@@ -1,0 +1,28 @@
+[
+  {
+    "id": "asyncio",
+    "name": "asyncio",
+    "latest": "3.11",
+    "versions": [
+      "3.11"
+    ],
+    "icon": "python"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "latest": "2024",
+    "versions": [
+      "2024"
+    ]
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "latest": "7.1.2",
+    "versions": [
+      "7.1.2"
+    ],
+    "icon": "typescript"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/it0dev/docs/main/registry/manifest.schema.json",
+  "title": "IT-0.dev Documentation Manifest",
+  "description": "List of libraries and versions served by IT-0.dev.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "latest", "versions"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9][a-z0-9._-]*$",
+        "description": "Lowercase library ID matching the folder name <id>/."
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Display name shown in the site, search, MCP, and llms.txt."
+      },
+      "latest": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^v?\\d+(?:\\.\\d+)*$",
+        "description": "Default version shown at /<id>. Must be in versions[]."
+      },
+      "versions": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^v?\\d+(?:\\.\\d+)*$"
+        },
+        "description": "Available versions, newest first. Each maps to <id>/<version>.md."
+      },
+      "icon": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9][a-z0-9._-]*$",
+        "description": "Optional icon name matching registry/_icons/<icon>.svg."
+      }
+    }
+  }
+}
