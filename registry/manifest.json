@@ -1,5 +1,14 @@
 [
   {
+    "id": "aiogram",
+    "name": "aiogram",
+    "latest": "3.34.0",
+    "versions": [
+      "3.34.0"
+    ],
+    "icon": "python"
+  },
+  {
     "id": "asyncio",
     "name": "asyncio",
     "latest": "3.11",
